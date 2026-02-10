@@ -1,0 +1,9 @@
+ #include<iostream>
+#include<algorithm>
+#include<cmath>
+#include<iomanip>
+using namespace std;
+int main()
+{ 
+   cout<<"hello github";
+}
